@@ -2296,6 +2296,14 @@
     "subcategory": "dex"
   },
   {
+    "name": "LiquidPad",
+    "description": "Agent-native token launchpad on Base. Pitch a vibe on X, ship a token in three steps. Every launch routes 80% creator fees, 15% LPAD buyback-and-burn, 5% LIQ buyback. ERC-8004 verified agent #50962 with onchain provenance for every token.",
+    "url": "https://www.liquidpad.site",
+    "imageUrl": "/images/partners/liquidpad.png",
+    "category": "ai",
+    "subcategory": "ai"
+  },
+  {
     "name": "Liteflow",
     "description": "Analyze, Launch, & Scale Web3 Projects. Liteflow unifies business insights, Web3 tools, & execution capabilities, enabling companies to grow, engage & monetize.",
     "url": "https://liteflow.com/",
